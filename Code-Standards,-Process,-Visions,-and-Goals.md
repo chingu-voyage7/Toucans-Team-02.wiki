@@ -43,17 +43,19 @@ We will log issues in GitHub to assign tasks and discuss issues. We'll use GitHu
 
 # Git and GitHub Process
 
-We will host the site from the `master` branch. All pull requests will be merged into the `dev` branch and once it's determined that the changes are successful, with no additional bugs (through manual testing), the project manager will merge from the `dev` branch to the master branch for publication.
+We will host the site from the `master` branch. All pull requests will be merged into the `dev` branch and once it's determined that the changes are successful, with no additional bugs (through manual testing), the project manager will merge from the `dev` branch to the `master` branch for publication.
 
-Each person's work will be done in their own fork and in a separate branch.
+Each person's work will be done in their local machine where they clone their team project repo and in a separate branch.
+
+Our default branch must be `dev`.
 
 # Specific Contribution/Merge Process
 
-- We only merge into the `dev` branch. When all of us agree that `dev` is stable and bug-free, we'll merge the `dev` branch into the master branch.
+- We only merge into the `dev` branch. When all of us agree that `dev` is stable and bug-free, we'll merge the `dev` branch into the `master` branch.
 
-- Only **@dirkduplooy** and **@a2-zubair** will accept pull requests and merge into `dev` or `master`.
+- **@a2-zubair** will accept pull requests and merge into `dev` or `master`.
 
-- All changes will be done in a `dev` branch in the contributor's private fork of the project.
+- All changes will be done in a `dev` branch in the contributor's private fork or clone of the project.
 
 - The contributor will then create a pull request from the private fork into the `dev` branch of the main repo.
 
@@ -61,15 +63,15 @@ Each person's work will be done in their own fork and in a separate branch.
 
 - Two team members must review and accept the code in order for the pull request to be accepted.
 
-- **@dirkduplooy** or **@a2-zubair** will accept the pull request and it will be merged into the `dev` branch when the pull 
+- **@a2-zubair** will accept the pull request and it will be merged into the `dev` branch when the pull 
     request:
 
-    - meets the requirements above
-    - satisfies the coding standards
+    - meets the requirements above.
+    - satisfies the coding standards.
     - shows that all merge conflicts have been resolved
-      has been reviewed and approved by at least two team members
+      has been reviewed and approved by at least two team members.
 
-- A pull request cannot be accepted and/or reviewed by the same person that created the pull request. So, for example, **@a2-zubair's** pull requests must follow this process, be reviewed by other team members, and be accepted by **@dirkduplooy** when the pull request is ready.
+- A pull request cannot be accepted and/or reviewed by the same person that created the pull request. So, for example, **@a2-zubair's** pull requests must follow this process, be reviewed by other team members, and be accepted by the team members when the pull request is ready. Than **@a2-zubair** will merge the pull request into `dev`.
 
 # Coding Standards
 
